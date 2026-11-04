@@ -1,11 +1,14 @@
 #if defined(flagMAIN)
 #include "FormEditor.h"
 
+namespace Upp { extern bool NoMemoryLeaksCheck; }
+
 static void DumpFormPreview(const String& path)
 {
 	FormWindow fw;
 	if(!fw.Load(path)) {
 		printf("ERROR: could not load %s\n", ~path);
+		NoMemoryLeaksCheck = true;
 		Exit(1);
 	}
 
@@ -13,6 +16,7 @@ static void DumpFormPreview(const String& path)
 	Array<FormLayout>& layouts = form.GetLayouts();
 	if(layouts.IsEmpty()) {
 		printf("ERROR: no layouts in form\n");
+		NoMemoryLeaksCheck = true;
 		Exit(1);
 	}
 
@@ -23,6 +27,7 @@ static void DumpFormPreview(const String& path)
 	bool ok = fw.Layout(layout_name);
 	if(!ok) {
 		printf("ERROR: Layout() failed\n");
+		NoMemoryLeaksCheck = true;
 		Exit(1);
 	}
 
@@ -141,6 +146,7 @@ static void DumpFormPreview(const String& path)
 			printf("  *** MISMATCH ***\n");
 		printf("\n");
 	}
+	NoMemoryLeaksCheck = true;
 	Exit(0);
 }
 
@@ -161,6 +167,7 @@ GUI_APP_MAIN
 	if(dump) {
 		if(open_path.IsEmpty()) {
 			printf("Usage: FormEditor --dump-form-preview <file.form>\n");
+			NoMemoryLeaksCheck = true;
 			Exit(1);
 		}
 		DumpFormPreview(open_path);
