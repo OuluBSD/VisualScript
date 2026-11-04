@@ -1,0 +1,13 @@
+description "Headless gate check for Form loading, layout calculation, and anchor resolution\377";
+
+uses
+	CtrlLib,
+	GridCtrl,
+	Form;
+
+file
+	FormEditorCheck.cpp;
+
+mainconfig
+	"" = "GUI",
+	"Valgrind" = "GUI USEMALLOC";

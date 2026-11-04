@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE form>
+<form>
+	<layouts>
+		<item>
+			<content>
+				<item x="250" y="170" cx="246" cy="207" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="trick_area"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="CONTAINER"/>
+						<property name="Anchor" value="CENTER"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="250" y="220" cx="72" cy="96" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="trick_left"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="TRICK"/>
+						<property name="Anchor" value="CENTER"/>
+						<property name="Parent" value="trick_area"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="340" y="180" cx="72" cy="96" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="trick_top"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="TRICK"/>
+						<property name="Anchor" value="CENTER"/>
+						<property name="Parent" value="trick_area"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="420" y="210" cx="72" cy="96" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="trick_right"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="TRICK"/>
+						<property name="Anchor" value="CENTER"/>
+						<property name="Parent" value="trick_area"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="337" y="281" cx="72" cy="96" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="trick_bottom"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="TRICK"/>
+						<property name="Anchor" value="CENTER"/>
+						<property name="Parent" value="trick_area"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="130" y="500" cx="552" cy="96" align="0" valign="2">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="hand_self"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="HAND"/>
+						<property name="Anchor" value="BOTTOM_CENTER"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="10" y="140" cx="72" cy="360" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="hand_left"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="HAND"/>
+						<property name="Anchor" value="CENTER_LEFT"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="130" y="40" cx="552" cy="96" align="0" valign="1">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="hand_top"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="HAND"/>
+						<property name="Anchor" value="TOP_CENTER"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="720" y="160" cx="72" cy="360" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="hand_right"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="HAND"/>
+						<property name="Anchor" value="CENTER_RIGHT"/>
+						<property name="Label" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="230" y="470" cx="280" cy="24" align="0" valign="2">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="label_self"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="LABEL"/>
+						<property name="Anchor" value="BOTTOM_CENTER"/>
+						<property name="Label" value=""/>
+						<property name="Text.Align" value="Center"/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="380" y="430" cx="120" cy="30" align="0" valign="2">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="button_clear"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Button"/>
+						<property name="UserClass" value="BUTTON"/>
+						<property name="Anchor" value="BOTTOM_CENTER"/>
+						<property name="Label" value="Clear"/>
+						<property name="Action" value=""/>
+						<property name="Tip" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+					</properties>
+				</item>
+				<item x="250" y="430" cx="120" cy="30" align="0" valign="2">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="button_pass"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Button"/>
+						<property name="UserClass" value="BUTTON"/>
+						<property name="Anchor" value="BOTTOM_CENTER"/>
+						<property name="Label" value="Pass cards"/>
+						<property name="Action" value=""/>
+						<property name="Tip" value=""/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+					</properties>
+				</item>
+				<item x="80" y="190" cx="160" cy="24" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="label_left"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="LABEL"/>
+						<property name="Anchor" value="CENTER_LEFT"/>
+						<property name="Label" value=""/>
+						<property name="Text.Align" value="Left"/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="520" y="170" cx="160" cy="24" align="0" valign="0">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="label_right"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="LABEL"/>
+						<property name="Anchor" value="CENTER_RIGHT"/>
+						<property name="Label" value=""/>
+						<property name="Text.Align" value="Right"/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="230" y="140" cx="280" cy="24" align="0" valign="1">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="label_top"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="LABEL"/>
+						<property name="Anchor" value="TOP_CENTER"/>
+						<property name="Label" value=""/>
+						<property name="Text.Align" value="Center"/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="260" y="220" cx="220" cy="108" align="2" valign="1">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="score_board"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="LABEL"/>
+						<property name="Anchor" value="TOP_RIGHT"/>
+						<property name="Label" value=""/>
+						<property name="Text.Align" value="Left"/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+				<item x="10" y="0" cx="750" cy="30" align="3" valign="1">
+					<name>Noname</name>
+					<properties>
+						<property name="Variable" value="status_line"/>
+						<property name="Frame" value="Default frame"/>
+						<property name="Type" value="Label"/>
+						<property name="UserClass" value="LABEL"/>
+						<property name="Anchor" value="TOP_HSIZE"/>
+						<property name="Label" value=""/>
+						<property name="Text.Align" value="Left"/>
+						<property name="OutlineDraw" value="0"/>
+						<property name="Font.Height" value="0"/>
+						<property name="Font.Color" value="data"/>
+					</properties>
+				</item>
+			</content>
+			<name></name>
+			<properties>
+				<property name="Form.Width" value="800"/>
+				<property name="Form.Height" value="600"/>
+				<property name="Form.MaximizeBox" value="false"/>
+				<property name="Form.MinimizeBox" value="false"/>
+				<property name="Form.Sizeable" value="false"/>
+				<property name="Form.ToolWindow" value="false"/>
+				<property name="Form.Name" value="KDE-Fidelity Hearts Table"/>
+				<property name="Form.Title" value="Hearts Table"/>
+				<property name="CardGame.Background" value="40,160,40"/>
+			</properties>
+		</item>
+	</layouts>
+</form>

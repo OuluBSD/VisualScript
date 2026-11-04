@@ -1,0 +1,12 @@
+description "Headless gate check for Form/Common data structures and anchor resolution\377";
+
+uses
+	Core,
+	Form/Common;
+
+file
+	FormCheck.cpp;
+
+mainconfig
+	"" = "",
+	"Valgrind" = "USEMALLOC";
