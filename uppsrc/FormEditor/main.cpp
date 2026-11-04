@@ -3,21 +3,19 @@
 
 namespace Upp { extern bool NoMemoryLeaksCheck; }
 
-static void DumpFormPreview(const String& path)
+static bool DumpFormPreview(const String& path)
 {
 	FormWindow fw;
 	if(!fw.Load(path)) {
 		printf("ERROR: could not load %s\n", ~path);
-		NoMemoryLeaksCheck = true;
-		Exit(1);
+		return false;
 	}
 
 	Form& form = fw.GetForm();
 	Array<FormLayout>& layouts = form.GetLayouts();
 	if(layouts.IsEmpty()) {
 		printf("ERROR: no layouts in form\n");
-		NoMemoryLeaksCheck = true;
-		Exit(1);
+		return false;
 	}
 
 	String layout_name = layouts[0].Get("Form.Name");
@@ -27,8 +25,7 @@ static void DumpFormPreview(const String& path)
 	bool ok = fw.Layout(layout_name);
 	if(!ok) {
 		printf("ERROR: Layout() failed\n");
-		NoMemoryLeaksCheck = true;
-		Exit(1);
+		return false;
 	}
 
 	FormLayout& lay = layouts[0];
@@ -146,8 +143,7 @@ static void DumpFormPreview(const String& path)
 			printf("  *** MISMATCH ***\n");
 		printf("\n");
 	}
-	NoMemoryLeaksCheck = true;
-	Exit(0);
+	return true;
 }
 
 #ifdef flagMAIN
@@ -168,9 +164,11 @@ GUI_APP_MAIN
 		if(open_path.IsEmpty()) {
 			printf("Usage: FormEditor --dump-form-preview <file.form>\n");
 			NoMemoryLeaksCheck = true;
-			Exit(1);
+			SetExitCode(1);
+			return;
 		}
-		DumpFormPreview(open_path);
+		NoMemoryLeaksCheck = true;
+		SetExitCode(DumpFormPreview(open_path) ? 0 : 1);
 		return;
 	}
 
